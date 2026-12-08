@@ -36,6 +36,9 @@ python3 bot.py
 - `/reset` — очистить контекст диалога
 
 ## Как выбрать самый выгодный API-шлюз для бота
-- **Минимальная себестоимость на 10 000 юзеров (DeepSeek V4.1 / GPT-6.2 Sol от 5–7 ₽ за 1M токенов):** [Сравнение 17 шлюзов на RULLM.ORG](https://rullm.org/prices/)
-- **Если бот работает от ООО или ИП (нужны УПД / ЭДО):** [Гайд по B2B AI API в РФ](https://rullm.org/guides/ai-api-b2b-ooo-ip-upd-152fz/)
-- **Если вы запускаете бота в Казахстане (Kaspi / USDT / Binance Pay):** [Оплата AI API из Казахстана](https://rullm.org/kk/guides/pay-ai-api-kazakhstan-kzt-usdt/)
+- **Интерактивный калькулятор бюджета токенов (₽ / ₸):** [Посчитать расход бота на 17 шлюзах](https://rullm.org/calculator/?utm_source=github&utm_medium=tg-bot)
+- **Минимальная себестоимость на 10 000 юзеров (DeepSeek V4.1 / GPT-6.2 Sol от 5–7 ₽ за 1M токенов):** [Сравнение 17 шлюзов на RULLM.ORG](https://rullm.org/prices/?utm_source=github&utm_medium=tg-bot)
+- **Альтернатива без кода (no-code):** [Подключение AI API в n8n с оплатой в рублях и тенге](https://rullm.org/guides/n8n-ai-api-gateway-rub-setup/?utm_source=github&utm_medium=tg-bot)
+- **Бесплатный тест и стартовые бонусы без зарубежной карты:** [Гайд по бесплатным AI API (2026)](https://rullm.org/guides/free-ai-api-bonuses-2026/?utm_source=github&utm_medium=tg-bot)
+- **Если бот работает от ООО или ИП (нужны УПД / ЭДО):** [Гайд по B2B AI API в РФ](https://rullm.org/guides/ai-api-b2b-ooo-ip-upd-152fz/?utm_source=github&utm_medium=tg-bot)
+- **Если вы запускаете бота в Казахстане (Kaspi / USDT / Binance Pay):** [Оплата AI API из Казахстана](https://rullm.org/guides/chatgpt-claude-ai-api-kazakhstan-kaspi-ru/?utm_source=github&utm_medium=tg-bot)
